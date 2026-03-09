@@ -1,0 +1,6 @@
+# Don't commit API keys!
+.env
+
+# Compiled files
+*.class
+out/
